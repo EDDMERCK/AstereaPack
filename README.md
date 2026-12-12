@@ -8,12 +8,12 @@
 Es un mod que descarga las texturas de Asterea al abrir Minecraft. Así entras al server sin esperar la descarga ni la pantalla de carga. Lo vamos a probar unos días antes de dárselo a los jugadores: **por favor, no lo compartas todavía.**
 
 ## 1. Descarga tu archivo (solo uno)
-- Fabric, Minecraft 1.21.9 a 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B1.21-fabric.jar)
-- NeoForge, 1.21.10 o 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B1.21-neoforge.jar)
-- Forge, 1.21.10 o 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B1.21-forge.jar)
-- Fabric, 26.1 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B26-fabric.jar)
-- NeoForge, 26.1.2 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B26-neoforge.jar)
-- Forge, 26.1.2 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.0/asterea-pack-1.1.0%2B26-forge.jar)
+- Fabric, Minecraft 1.21.9 a 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B1.21-fabric.jar)
+- NeoForge, 1.21.10 o 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B1.21-neoforge.jar)
+- Forge, 1.21.10 o 1.21.11: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B1.21-forge.jar)
+- Fabric, 26.1 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B26-fabric.jar)
+- NeoForge, 26.1.2 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B26-neoforge.jar)
+- Forge, 26.1.2 a 26.3: [Descargar](https://github.com/EDDMERCK/AstereaPack/releases/download/v1.1.1/asterea-pack-1.1.1%2B26-forge.jar)
 
 No necesita Fabric API ni otros mods. Si el juego dice que tu loader es viejo, actualízalo.
 
